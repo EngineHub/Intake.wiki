@@ -70,7 +70,7 @@ public class IgniteCommand {
     public void ignite(Player player, @Switch("b") Player blameItOn) {
         player.setFireTicks(40);
         if (blameItOn != null) {
-            player.sendMessage("It looks like " + blameItOn + " set you on fire!");"
+            player.sendMessage("It looks like " + blameItOn + " set you on fire!");
         } else {
             player.sendMessage("You appear to be on fire.");
         }
