@@ -1,4 +1,4 @@
-Dispatchers, as mentioned in [[concepts page|Home]], contain a list of registered commands.
+Dispatchers, as mentioned on the [[concepts page|Home]], contain a list of registered commands.
 
 Currently, Intake only provides one dispatcher, `SimpleDispatcher`. It can be created easily:
 
