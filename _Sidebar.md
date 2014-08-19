@@ -1,4 +1,7 @@
 # Intake Wiki
 
 * [[Home]]
-* [[Custom Parameter Types]]
+* [[Dispatchers]]
+* [[Parametric Builder]]
+  * [[Custom Parameter Types]]
+
