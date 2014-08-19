@@ -41,6 +41,17 @@ The second argument, `locals`, is an instance of `CommandLocals` (see the [[comm
 
 Lastly, the third argument is a list of parent commands. In this case, because `/tp` is a root command, we pass an empty `String[0]`. `SimpleDispatcher` will automatically append "admin" to the parent commands array when it passes on the call to the sub-commands of "admin."
 
+More information about handling exceptions, errors, and so on is described in the _[[Handling exceptions]]_. In addition, _[[Implementing help]]_ may be of interest.
+
 ## Sub-commands
 
 As mentioned previously, to make a sub-command, simply register one dispatcher under another, like you would any other command.
+
+## SimpleDispatcher behavior
+
+If you choose to use `SimpleDispatcher`, be aware of the following behavior:
+
+* If there is no sub-command found, then a `InvalidUsageException` exception is thrown with some message along the lines of "can't find that sub-command" and it provides itself as the command.
+* If no sub-commands are even registered, then a `InvalidUsageException` exception is thrown with some message along the lines of "there are no sub-commands" and it provides itself as the command.
+* `getSuggestions()` will return sub-commands as [[suggestions]].
+* `testPermission()` (of `CommandCallable`) will return true if there is at least one command that also returns true. Otherwise, false is returned. This means that if the dispatcher is put under another one, it will "disappear" from help lists (if you implement your help lists so they check permissions) if there is no usable sub-command.
