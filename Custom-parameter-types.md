@@ -1,4 +1,4 @@
-This guide describes how you use custom parameter types when using `ParametricBuilder`.
+This guide describes how you use custom parameter types when using the [[parametric builder]].
 
 For the code samples, the classes demonstrated are from Bukkit. `CommandSender` describes an actor that can execute commands (players, remote users, etc.). `Player` implements `CommandSender` and can be cast from `CommandSender`.
 
