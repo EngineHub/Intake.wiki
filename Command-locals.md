@@ -23,7 +23,7 @@ The reasoning behind this design decision was to:
 
 * Allow the passing of many contextual items at once.
 * Avoid coupling the command handler to a certain manner of calling commands.
-* Avoid adding generics to all the command classes (i.e. CommandCallable<Player>, Dispatcher<Player>, etc.)
+* Avoid adding generics to all the command classes (i.e. `CommandCallable<Player>`, `Dispatcher<Player>`, etc.)
 
 ### Reducing the boilerplate
 
