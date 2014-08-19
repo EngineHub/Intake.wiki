@@ -41,7 +41,7 @@ The second argument, `locals`, is an instance of `CommandLocals` (see the [[comm
 
 Lastly, the third argument is a list of parent commands. In this case, because `/tp` is a root command, we pass an empty `String[0]`. `SimpleDispatcher` will automatically append "admin" to the parent commands array when it passes on the call to the sub-commands of "admin."
 
-More information about handling exceptions, errors, and so on is described in the _[[Handling exceptions]]_. In addition, _[[Implementing help]]_ may be of interest.
+More information about handling exceptions, errors, and so on is described in the [[Handling exceptions]]. In addition, [[Implementing help]] may be of interest.
 
 ## Sub-commands
 
