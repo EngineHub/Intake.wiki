@@ -19,6 +19,12 @@ command.call(arguments, locals, /* ... */);
 
 Unfortunately, this does make for additional code. On the other hand, if you are using the [[parametric builder]], this is not a problem because there is no need to directly work with the `call()` method. The builder will generate its own command handler to call yours.
 
+The reasoning behind this design decision was to:
+
+* Allow the passing of many contextual items at once.
+* Avoid coupling the command handler to a certain manner of calling commands.
+* Avoid adding generics to all the command classes (i.e. CommandCallable<Player>, Dispatcher<Player>, etc.)
+
 ### Reducing the boilerplate
 
 Even if you are writing your own `CommandCallable` instances, you can work around the problem with some simple inheritance:
