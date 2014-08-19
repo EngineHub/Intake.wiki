@@ -4,6 +4,8 @@
 * [[Command locals]]
 * [[Creating a command]]
 * [[Dispatchers]]
+  * [[Inspecting commands]]
+  * [[Auto-completion]]
 * [[Parametric builder]]
   * [[Parameters]]
     * [[Custom parameter types]]
@@ -11,7 +13,11 @@
   * [[Invocation listeners]]
   * [[Exception converters]]
 * [[Fluent interface]]
-* [[Backwards compatibility]]
+* [[Porting from old code]]
+
+## Bukkit
+
+* [[Dynamic Bukkit registration]]
 
 ***
 
