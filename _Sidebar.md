@@ -1,4 +1,4 @@
-Welcome to the Intake wiki!
+# Intake Wiki
 
-* Parametric Builder
-  * [Custom Parameter Types](Custom-Parameter-Types)
+* [[Home]]
+* [[Custom Parameter Types]]
