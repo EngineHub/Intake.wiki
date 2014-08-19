@@ -19,6 +19,6 @@ The `locals` argument is an instance of [[command locals]].
 
 The `getDescription()` call needs to return a `Description`. More information is about what you could return is explained in the [[Descriptions]] page
 
-Lastly, the purpose of `testPermission()` is for a quick cursory check. While Invoke actually doesn't do anything with this data (as of writing), it will come in handy if you want to implement a `/help` command and you don't want to show commands that the user can't use.
+Lastly, the purpose of `testPermission()` is for a quick cursory check. While Intake actually doesn't do anything with this data (as of writing), it will come in handy if you want to implement a `/help` command and you don't want to show commands that the user can't use (see [[Implementing help]]).
 
 Remember, the contents of the locals object is up to you. You may want to put the caller of the command in it.
