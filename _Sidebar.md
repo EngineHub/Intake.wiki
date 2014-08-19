@@ -16,6 +16,7 @@
   * [[Invocation listeners]]
   * [[Exception converters]]
 * [[Fluent interface]]
+* [[Argument parsing]]
 * [[Porting from old code]]
 
 ***
