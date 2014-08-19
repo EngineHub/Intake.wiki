@@ -6,8 +6,6 @@ Currently, Intake only provides one dispatcher, `SimpleDispatcher`. It can be cr
 Dispatcher dispatcher = new SimpleDispatcher();
 ```
 
-**Warning:** Currently, you cannot replace existing commands in `SimpleDispatcher`. This is not a result of some major limitation -- rather, it simply has not been implemented yet. Attempting to re-register a command will result in an `IllegalArgumentException` exception.
-
 ## Registering
 
 To register a command, first, implement your command as a `CommandCallable` (or see [[Parametric builder]] to use the annotation method) and then you use the `registerCommand()` method on a dispatcher. The register method takes a callable and a vararg list of command aliases, where the **first alias is the name of the command**.
@@ -17,6 +15,8 @@ registerCommand(new TeleportCommand(), "teleport", "tp");
 ```
 
 The list of command aliases is a `String[]`, but here we use Java's varags and enter `"teleport", "tp"`.
+
+**Warning:** Currently, you cannot replace existing commands in `SimpleDispatcher`. This is not a result of some major limitation -- rather, it simply has not been implemented yet. Attempting to re-register a command will result in an `IllegalArgumentException` exception.
 
 ## Calling
 
