@@ -1,6 +1,6 @@
 Commands locals is a "context" for commands. Its purpose is to pass extra information related to the execution of a command without passing it as an argument in the command library.
 
-## Locals instead of parameters
+## Context instead of parameters
 
 For example, instead of
 
