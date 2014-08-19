@@ -29,7 +29,9 @@ While you could write a dedicated class to implement the `Binding` interface, yo
 ```java
 public class PlayerBinding extends BindingHelper {
 
-    @BindingMatch(type = Player.class, behavior = BindingBehavior.CONSUMES)
+    @BindingMatch(type = Player.class,
+                  behavior = BindingBehavior.CONSUMES,
+                  consumedCount = 1)
     public Player getPlayerInput(ArgumentStack context) throws ParameterException {
         String input = context.next(); // Get the next string from the argument stream
 
@@ -46,7 +48,7 @@ public class PlayerBinding extends BindingHelper {
 
 The `type=` parameter tells the framework what kind of object to match, and the `behavior=` tells the command framework that you will be consuming a parameter. 
 
-***Note:*** Actually, `behavior=` may be currently optional because it was previously used to determine automatic completion of parameters. The goal was that if you used, for example, `Location target` in your command handler method, the user could type `/tp #ho<TAB>` and magically, the command framework could auto-complete the command to `/tp #home` (as an example). However, that feature was removed because it wasn't well tested and presented some problems. Still, you may want to define the behavior anyway.
+The `consumedCount=` parameter indicates the most likely number of arguments that will be consumed. This is important to specify because it allows for optional parameters that are not at the end of a command. For example, `//replace [<from>] <to>` can be implemented in Intake. However, if you plan on using parameters that consume a variable number of parameters, such as a theoretical location parameter that accepts both `<x> <y> <z>` as well as `<name>`, such a location parameter should not appear optional in the middle of other required parameters.
 
 Once you've created a binding, you have to register it:
 
@@ -95,7 +97,9 @@ Accessing the contextual value from a binding is easy:
 ```java
 public class MyBinding extends BindingHelper {
 
-    @BindingMatch(type = CommandSender.class, behavior = BindingBehavior.PROVIDES)
+    @BindingMatch(type = CommandSender.class,
+                  behavior = BindingBehavior.PROVIDES,
+                  consumedCount = 0) // No arguments consumed
     public Player getCommandSender(ArgumentStack context) throws ParameterException {
         CommandSender sender = context.getContext().getLocals().get(CommandSender.class);
         if (sender == null) {
@@ -137,7 +141,10 @@ One solution is to make a custom annotation such as `@Sender`. The particular de
 ```java
 public class MyBinding extends BindingHelper {
 
-    @BindingMatch(classifier = Sender.class, type = Player.class, behavior = BindingBehavior.PROVIDES)
+    @BindingMatch(classifier = Sender.class, // The annotation
+                  type = Player.class, // What is annotated
+                  behavior = BindingBehavior.PROVIDES,
+                  consumedCount = 0)
     public Player getPlayerSender(ArgumentStack context, Sender sender) throws ParameterException {
         CommandSender sender = context.getContext().getLocals().get(CommandSender.class);
         if (sender == null) {
