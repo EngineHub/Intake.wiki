@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Command locals]]
-* [[Creating a command]]
+* [[Command creation]]
 * [[Dispatchers]]
   * [[Inspecting commands]]
   * [[Auto-completion]]
