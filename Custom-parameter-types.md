@@ -50,6 +50,8 @@ The `type=` parameter tells the framework what kind of object to match, and the 
 
 The `consumedCount=` parameter indicates the most likely number of arguments that will be consumed. This is important to specify because it allows for optional parameters that are not at the end of a command. For example, `//replace [<from>] <to>` can be implemented in Intake. However, if you plan on using parameters that consume a variable number of parameters, such as a theoretical location parameter that accepts both `<x> <y> <z>` as well as `<name>`, such a location parameter should not appear optional in the middle of other required parameters.
 
+In addition, `consumedCount=` is used to _predict_ the number of arguments for those optional-arguments-in-the-middle cases, but the actual number of parameters that you consume is not checked. 
+
 Once you've created a binding, you have to register it:
 
 ```java
