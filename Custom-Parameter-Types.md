@@ -1,10 +1,8 @@
-# Custom Parameter Types
-
 This guide describes how you use custom parameter types when using `ParametricBuilder`.
 
 For the code samples, the classes demonstrated are from Bukkit. `CommandSender` describes an actor that can execute commands (players, remote users, etc.). `Player` implements `CommandSender` and can be cast from `CommandSender`.
 
-## Accepting a Player Argument
+## Accepting a player argument
 
 Let's say that you want users to be able to specify a player. For example, you might want to make an `/ignite player` command.
 
@@ -24,7 +22,7 @@ public class IgniteCommand {
 
 However, the command framework doesn't know what `Player` is or how to instantiate one, so we have to create and register a `Binding`.
 
-### Creating a Binding
+### Creating a binding
 
 While you could write a dedicated class to implement the `Binding` interface, you can use `BindingHelper` instead. With that helper class, you can annotate methods with `@BindingMatch`.
 
@@ -59,7 +57,7 @@ builder.addBinding(new PlayerBinding());
 
 Once registered, the ignite command will work as intended.
 
-### Works as a Flag
+### Works as a flag
 
 You can also use a player as a flag argument too, such as in `/ignite -b sk89q wizjany` (-b is a flag, which takes a value). Your command handler would have to look like this:
 
@@ -81,7 +79,7 @@ public class IgniteCommand {
 
 Remember `context.next()` from the binding? Whether the argument was specified as a flag or not, you don't have to worry.
 
-### Accepting a Contextual Value
+### Accepting a contextual value
 
 Previously demonstrated were arguments that users would specify, but there may be contextual arguments that you may want access to, such as the current `CommandSender`.
 
@@ -130,7 +128,7 @@ public class IgniteCommand {
 }
 ```
 
-## Custom Annotations
+## Matching with annotations
 
 What if a command can only be called by players and you want to cast `CommandSender` to a `Player` object automatically? Since you also want `Player` to be a possible input argument (i.e. `/command player`), you don't want to replace the binding that was previously made for `Player`.
 
