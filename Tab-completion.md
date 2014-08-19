@@ -1,4 +1,4 @@
-Intake supports providing argument auto-completion.
+Intake supports providing argument auto-completion suggestions.
 
 `CommandCallable` implements `CommandCompleter`, which defines
 
