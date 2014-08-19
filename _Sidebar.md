@@ -6,7 +6,7 @@
 * [[Descriptions]]
 * [[Dispatchers]]
   * [[Inspecting commands]]
-  * [[Suggestions]]
+  * [[Tab completion]]
   * [[Handling exceptions]]
   * [[Implementing help]]
 * [[Parametric builder]]
