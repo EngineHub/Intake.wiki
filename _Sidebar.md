@@ -1,6 +1,8 @@
 # Intake Wiki
 
 * [[Home]]
+* [[Command locals]]
+* [[Creating a command]]
 * [[Dispatchers]]
 * [[Parametric builder]]
   * [[Parameters]]
