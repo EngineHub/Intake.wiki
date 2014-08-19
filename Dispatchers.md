@@ -53,5 +53,5 @@ If you choose to use `SimpleDispatcher`, be aware of the following behavior:
 
 * If there is no sub-command found, then a `InvalidUsageException` exception is thrown with some message along the lines of "can't find that sub-command" and it provides itself as the command.
 * If no sub-commands are even registered, then a `InvalidUsageException` exception is thrown with some message along the lines of "there are no sub-commands" and it provides itself as the command.
-* `getSuggestions()` will return sub-commands as [[suggestions]].
+* `getSuggestions()` will return sub-commands for [[tab completion]].
 * `testPermission()` (of `CommandCallable`) will return true if there is at least one command that also returns true. Otherwise, false is returned. This means that if the dispatcher is put under another one, it will "disappear" from help lists (if you implement your help lists so they check permissions) if there is no usable sub-command.
