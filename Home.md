@@ -11,7 +11,7 @@ Command processing in Intake involves several concepts:
 
 The reason while it's split up into several interfaces is to allow re-use. You can swap around descriptions, callables, and command aliases easily. That said, you may end up using the "parametric builder," so you would not even need to bother with most of these concepts too much.
 
-## Parametric Builder
+## Parametric builder
 
 One large part of Intake is the `ParametricBuilder` class, which builds `CommandCallables` from methods in a class that have been annotated with `@Command`. This portion of Intake is entirely optional, though it is perhaps the main reason to use Intake.
 
@@ -29,3 +29,5 @@ public class MyCommands {
 
 }
 ```
+
+For more information, see the [[parametric builder documentation]].
