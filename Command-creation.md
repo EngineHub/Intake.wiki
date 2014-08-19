@@ -22,3 +22,7 @@ The `getDescription()` call needs to return a `Description`. More information is
 Lastly, the purpose of `testPermission()` is for a quick cursory check. While Intake actually doesn't do anything with this data (as of writing), it will come in handy if you want to implement a `/help` command and you don't want to show commands that the user can't use (see [[Implementing help]]).
 
 Remember, the contents of the locals object is up to you. You may want to put the caller of the command in it.
+
+### Parsing arguments
+
+If you want to make use of flags (`-f value`) and more advanced constructs, see the page on [[argument parsing]].
