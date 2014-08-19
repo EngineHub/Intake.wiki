@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Command locals]]
 * [[Command creation]]
+* [[Descriptions]]
 * [[Dispatchers]]
   * [[Inspecting commands]]
   * [[Suggestions]]
@@ -16,10 +17,6 @@
   * [[Exception converters]]
 * [[Fluent interface]]
 * [[Porting from old code]]
-
-## Bukkit
-
-* [[Dynamic Bukkit registration]]
 
 ***
 
