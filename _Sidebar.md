@@ -2,8 +2,14 @@
 
 * [[Home]]
 * [[Dispatchers]]
-* [[Parametric Builder]]
-  * [[Custom Parameter Types]]
+* [[Parametric builder]]
+  * [[Parameters]]
+    * [[Custom parameter types]]
+  * [[Authorizers]]
+  * [[Invocation listeners]]
+  * [[Exception converters]]
+* [[Fluent interface]]
+* [[Backwards compatibility]]
 
 ***
 
