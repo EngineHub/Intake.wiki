@@ -65,6 +65,7 @@ You can also use a player as a flag argument too, such as in `/ignite -b sk89q w
 
 ```java
 public class IgniteCommand {
+
     @Command(aliases = "ignite", desc = "Set a player on fire")
     public void ignite(Player player, @Switch("b") Player blameItOn) {
         player.setFireTicks(40);
