@@ -4,7 +4,9 @@ An authorizer checks whether or not an actor has permission to call a certain co
 
 To register an authorizer, you first need to construct a ``ParametricBuilder``. The ``setAuthorizer()`` method simply takes one parameter: your authorizer implementation.
 
-``builder.setAuthorizer(new ActorAuthorizer());``
+```java
+builder.setAuthorizer(new ActorAuthorizer());
+```
 
 # Implementing an authorizer
 
